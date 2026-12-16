@@ -1,0 +1,12 @@
+E:\Download\uu-enhance-main\src\core\dllmain.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\dllmain.obj
+E:\Download\uu-enhance-main\src\core\proxy.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\proxy.obj
+E:\Download\uu-enhance-main\src\core\config.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\config.obj
+E:\Download\uu-enhance-main\src\hook\hookset.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\hookset.obj
+E:\Download\uu-enhance-main\src\hook\resolver.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\resolver.obj
+E:\Download\uu-enhance-main\src\hook\sig.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\sig.obj
+E:\Download\uu-enhance-main\src\features\hooks.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\hooks.obj
+E:\Download\uu-enhance-main\src\features\entitlement.cpp;E:\Download\uu-enhance-main\build\uu_version.dir\Release\entitlement.obj
+E:\Download\uu-enhance-main\vendor\minhook\src\buffer.c;E:\Download\uu-enhance-main\build\uu_version.dir\Release\buffer.obj
+E:\Download\uu-enhance-main\vendor\minhook\src\hook.c;E:\Download\uu-enhance-main\build\uu_version.dir\Release\hook.obj
+E:\Download\uu-enhance-main\vendor\minhook\src\trampoline.c;E:\Download\uu-enhance-main\build\uu_version.dir\Release\trampoline.obj
+E:\Download\uu-enhance-main\vendor\minhook\src\hde\hde64.c;E:\Download\uu-enhance-main\build\uu_version.dir\Release\hde64.obj

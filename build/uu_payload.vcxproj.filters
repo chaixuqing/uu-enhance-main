@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="E:\Download\uu-enhance-main\build\CMakeFiles\389e16b0a6e584019ece815c640545bf\version.dll.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\Download\uu-enhance-main\build\CMakeFiles\9d8138dcab6f5bc5a27c14be80d6313e\uu_payload.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="E:\Download\uu-enhance-main\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="E:\Download\uu-enhance-main\build\CMakeFiles\uu_payload" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{420D4583-4E69-399B-8612-0A15E59EE335}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,30 @@
+^E:\DOWNLOAD\UU-ENHANCE-MAIN\BUILD\CMAKEFILES\389E16B0A6E584019ECE815C640545BF\VERSION.DLL.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory E:/Download/uu-enhance-main/build/payload
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E copy_if_different E:/Download/uu-enhance-main/build/Release/version.dll E:/Download/uu-enhance-main/build/payload/version.dll
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOWNLOAD\UU-ENHANCE-MAIN\BUILD\CMAKEFILES\9D8138DCAB6F5BC5A27C14BE80D6313E\UU_PAYLOAD.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^E:\DOWNLOAD\UU-ENHANCE-MAIN\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/Download/uu-enhance-main -BE:/Download/uu-enhance-main/build --check-stamp-file E:/Download/uu-enhance-main/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

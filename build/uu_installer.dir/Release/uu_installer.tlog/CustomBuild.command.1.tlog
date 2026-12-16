@@ -1,0 +1,10 @@
+^E:\DOWNLOAD\UU-ENHANCE-MAIN\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SE:/Download/uu-enhance-main -BE:/Download/uu-enhance-main/build --check-stamp-file E:/Download/uu-enhance-main/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
